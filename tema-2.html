@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es" data-version="hibrida">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tema 2 · Template Waygroup OVA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+<link rel="stylesheet" href="assets/css/presets/theme-waygroup.css" />
+<link rel="stylesheet" href="assets/css/core.css" />
+</head>
+<body class="wg-body">
+<button class="wg-burger" data-wg-burger><iconify-icon icon="mdi:menu"></iconify-icon></button>
+<div class="wg-app">
+  <aside class="wg-sidebar" data-wg-sidebar data-current="tema-2"></aside>
+  <main class="wg-main">
+    <div class="wg-topbar">
+      <div class="wg-breadcrumb" data-wg-breadcrumb data-current="tema-2"></div>
+      <div class="wg-topbar__actions">
+        <div class="wg-version-switch" data-wg-version-switch></div>
+        <a href="presets.html" class="wg-iconbtn"><iconify-icon icon="mdi:palette"></iconify-icon></a>
+        <a href="showcase.html" class="wg-iconbtn wg-iconbtn--accent"><iconify-icon icon="mdi:view-grid"></iconify-icon></a>
+      </div>
+    </div>
+
+    <article class="wg-screen">
+      <header class="wg-screen__head" data-reveal>
+        <div class="wg-screen__eyebrow">Pantalla 04 · Tema 2</div>
+        <h1 class="wg-screen__title">Segundo tema del curso</h1>
+        <p class="wg-screen__lead">Tabs, stepper, línea de tiempo y checklist interactivo.</p>
+      </header>
+
+      <h3 style="margin-bottom:20px;">Pestañas</h3>
+      <div class="wg-tabs" data-reveal>
+        <div class="wg-tabs__nav">
+          <button class="wg-tabs__btn is-active"><iconify-icon icon="mdi:information"></iconify-icon> Información</button>
+          <button class="wg-tabs__btn"><iconify-icon icon="mdi:cog"></iconify-icon> Proceso</button>
+          <button class="wg-tabs__btn"><iconify-icon icon="mdi:chart-bar"></iconify-icon> Resultados</button>
+        </div>
+        <div class="wg-tabs__panels">
+          <div class="wg-tabs__panel is-active"><h4>Panel 1 · Información</h4><p>Contenido del primer tab.</p></div>
+          <div class="wg-tabs__panel"><h4>Panel 2 · Proceso</h4><p>Contenido del segundo tab.</p></div>
+          <div class="wg-tabs__panel"><h4>Panel 3 · Resultados</h4><p>Contenido del tercer tab.</p></div>
+        </div>
+      </div>
+
+      <h3 style="margin:56px 0 20px;">Stepper · proceso secuencial</h3>
+      <div class="wg-stepper" data-reveal>
+        <div class="wg-step">
+          <div class="wg-step__num"><span>01</span></div>
+          <div class="wg-step__card">
+            <span class="wg-step__tag">Fase 1</span>
+            <h3>Primer paso</h3>
+            <p>Descripción del primer momento del proceso.</p>
+          </div>
+        </div>
+        <div class="wg-step">
+          <div class="wg-step__num"><span>02</span></div>
+          <div class="wg-step__card">
+            <span class="wg-step__tag">Fase 2</span>
+            <h3>Segundo paso</h3>
+            <p>Descripción del segundo momento del proceso.</p>
+          </div>
+        </div>
+        <div class="wg-step">
+          <div class="wg-step__num"><span>03</span></div>
+          <div class="wg-step__card">
+            <span class="wg-step__tag">Fase 3</span>
+            <h3>Tercer paso</h3>
+            <p>Descripción del tercer momento del proceso.</p>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin:56px 0 20px;">Checklist interactivo</h3>
+      <div class="wg-checklist" data-reveal>
+        <div class="wg-checklist__head">
+          <h3 style="margin:0; font-size:1.1rem;">Pasos del protocolo</h3>
+          <div class="wg-checklist__count"><strong>0</strong> / 4 completados</div>
+        </div>
+        <ul class="wg-checklist__list">
+          <li class="wg-checklist__item"><span class="wg-checklist__box"><iconify-icon icon="mdi:check"></iconify-icon></span><span class="wg-checklist__text">Primer paso del protocolo.</span></li>
+          <li class="wg-checklist__item"><span class="wg-checklist__box"><iconify-icon icon="mdi:check"></iconify-icon></span><span class="wg-checklist__text">Segundo paso del protocolo.</span></li>
+          <li class="wg-checklist__item"><span class="wg-checklist__box"><iconify-icon icon="mdi:check"></iconify-icon></span><span class="wg-checklist__text">Tercer paso del protocolo.</span></li>
+          <li class="wg-checklist__item"><span class="wg-checklist__box"><iconify-icon icon="mdi:check"></iconify-icon></span><span class="wg-checklist__text">Cuarto paso del protocolo.</span></li>
+        </ul>
+      </div>
+
+      <h3 style="margin:56px 0 20px;">Material descargable</h3>
+      <div class="wg-descargas" data-reveal>
+        <a href="#" class="wg-descarga">
+          <div class="wg-descarga__ico"><iconify-icon icon="mdi:file-pdf-box"></iconify-icon></div>
+          <div class="wg-descarga__info"><strong>Material PDF del curso</strong><span>Síntesis del contenido · 2.4 MB</span></div>
+          <span class="wg-descarga__action"><iconify-icon icon="mdi:download"></iconify-icon> Descargar</span>
+        </a>
+        <a href="#" class="wg-descarga">
+          <div class="wg-descarga__ico"><iconify-icon icon="mdi:folder-zip"></iconify-icon></div>
+          <div class="wg-descarga__info"><strong>Recursos complementarios</strong><span>Pack ZIP · 18.7 MB</span></div>
+          <span class="wg-descarga__action"><iconify-icon icon="mdi:download"></iconify-icon> Descargar</span>
+        </a>
+      </div>
+    </article>
+    <nav class="wg-screen-nav" data-wg-screen-nav data-current="tema-2"></nav>
+  </main>
+</div>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/core.js"></script>
+</body>
+</html>

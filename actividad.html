@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es" data-version="hibrida">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Actividad · Template Waygroup OVA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+<link rel="stylesheet" href="assets/css/presets/theme-waygroup.css" />
+<link rel="stylesheet" href="assets/css/core.css" />
+</head>
+<body class="wg-body">
+<button class="wg-burger" data-wg-burger><iconify-icon icon="mdi:menu"></iconify-icon></button>
+<div class="wg-app">
+  <aside class="wg-sidebar" data-wg-sidebar data-current="actividad"></aside>
+  <main class="wg-main">
+    <div class="wg-topbar">
+      <div class="wg-breadcrumb" data-wg-breadcrumb data-current="actividad"></div>
+      <div class="wg-topbar__actions">
+        <div class="wg-version-switch" data-wg-version-switch></div>
+        <a href="presets.html" class="wg-iconbtn"><iconify-icon icon="mdi:palette"></iconify-icon></a>
+        <a href="showcase.html" class="wg-iconbtn wg-iconbtn--accent"><iconify-icon icon="mdi:view-grid"></iconify-icon></a>
+      </div>
+    </div>
+
+    <article class="wg-screen">
+      <header class="wg-screen__head" data-reveal>
+        <div class="wg-screen__eyebrow">Pantalla 05 · Actividad</div>
+        <h1 class="wg-screen__title">Verifica tu aprendizaje</h1>
+        <p class="wg-screen__lead">Combinación de actividades: quiz, emparejar conceptos y ordenar pasos.</p>
+      </header>
+
+      <div class="wg-quiz" data-reveal>
+        <div class="wg-quiz__head">
+          <span class="wg-quiz__progress">Pregunta 1 de 1</span>
+          <span class="wg-quiz__progress" style="color:var(--c-acento);"><iconify-icon icon="mdi:trophy"></iconify-icon> 0/1</span>
+        </div>
+        <div class="wg-quiz__bar"><div class="wg-quiz__bar-fill" style="width:100%"></div></div>
+        <h3 class="wg-quiz__question">¿Cuál es la respuesta correcta a esta pregunta de ejemplo?</h3>
+        <div class="wg-quiz__opts">
+          <button class="wg-quiz__opt"><span class="wg-quiz__opt-letter">A</span><span>Primera opción.</span></button>
+          <button class="wg-quiz__opt" data-correct="true"><span class="wg-quiz__opt-letter">B</span><span>Segunda opción · esta es la correcta.</span></button>
+          <button class="wg-quiz__opt"><span class="wg-quiz__opt-letter">C</span><span>Tercera opción.</span></button>
+          <button class="wg-quiz__opt"><span class="wg-quiz__opt-letter">D</span><span>Cuarta opción.</span></button>
+        </div>
+        <div class="wg-quiz__feedback"
+             data-correct="<strong>✓ Correcto.</strong> Explicación de por qué esta opción es la correcta."
+             data-wrong="<strong>✗ Revisa el contenido.</strong> Pista o referencia al tema donde se trató esto."></div>
+      </div>
+
+      <h3 style="margin: 56px 0 16px;">Empareja los conceptos</h3>
+      <div class="wg-actividad" data-reveal>
+        <div class="wg-actividad__head">
+          <span class="wg-actividad__tag"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon> Click en cada columna</span>
+        </div>
+        <div class="wg-empar">
+          <div class="wg-empar__col">
+            <div class="wg-empar__item" data-wg-match="a">Concepto A</div>
+            <div class="wg-empar__item" data-wg-match="b">Concepto B</div>
+            <div class="wg-empar__item" data-wg-match="c">Concepto C</div>
+          </div>
+          <div class="wg-empar__col">
+            <div class="wg-empar__item" data-wg-match="c">Definición del C</div>
+            <div class="wg-empar__item" data-wg-match="a">Definición del A</div>
+            <div class="wg-empar__item" data-wg-match="b">Definición del B</div>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin: 56px 0 16px;">Ordena los pasos</h3>
+      <div class="wg-actividad" data-reveal>
+        <div class="wg-actividad__head">
+          <span class="wg-actividad__tag"><iconify-icon icon="mdi:drag"></iconify-icon> Arrastra para reordenar</span>
+        </div>
+        <ul class="wg-orden">
+          <li class="wg-orden__item" data-wg-order="3"><span class="wg-orden__num">1</span><span>Paso desordenado A (correcto: posición 3)</span><iconify-icon class="wg-orden__grip" icon="mdi:drag-horizontal"></iconify-icon></li>
+          <li class="wg-orden__item" data-wg-order="1"><span class="wg-orden__num">2</span><span>Paso desordenado B (correcto: posición 1)</span><iconify-icon class="wg-orden__grip" icon="mdi:drag-horizontal"></iconify-icon></li>
+          <li class="wg-orden__item" data-wg-order="2"><span class="wg-orden__num">3</span><span>Paso desordenado C (correcto: posición 2)</span><iconify-icon class="wg-orden__grip" icon="mdi:drag-horizontal"></iconify-icon></li>
+        </ul>
+        <button class="wg-btn wg-btn--primary" style="margin-top: 20px;" data-wg-orden-check>Verificar orden <iconify-icon icon="mdi:check" class="arrow"></iconify-icon></button>
+      </div>
+    </article>
+    <nav class="wg-screen-nav" data-wg-screen-nav data-current="actividad"></nav>
+  </main>
+</div>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/core.js"></script>
+</body>
+</html>

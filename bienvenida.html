@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es" data-version="hibrida">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Bienvenida · Template Waygroup OVA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+<link rel="stylesheet" href="assets/css/presets/theme-waygroup.css" />
+<link rel="stylesheet" href="assets/css/core.css" />
+</head>
+<body class="wg-body">
+<button class="wg-burger" data-wg-burger><iconify-icon icon="mdi:menu"></iconify-icon></button>
+<div class="wg-app">
+  <aside class="wg-sidebar" data-wg-sidebar data-current="bienvenida"></aside>
+  <main class="wg-main">
+    <div class="wg-topbar">
+      <div class="wg-breadcrumb" data-wg-breadcrumb data-current="bienvenida"></div>
+      <div class="wg-topbar__actions">
+        <div class="wg-version-switch" data-wg-version-switch></div>
+        <a href="presets.html" class="wg-iconbtn"><iconify-icon icon="mdi:palette"></iconify-icon></a>
+        <a href="showcase.html" class="wg-iconbtn wg-iconbtn--accent"><iconify-icon icon="mdi:view-grid"></iconify-icon></a>
+      </div>
+    </div>
+
+    <article class="wg-screen">
+      <header class="wg-screen__head" data-reveal>
+        <div class="wg-screen__eyebrow">Pantalla 02 · Bienvenida</div>
+        <h1 class="wg-screen__title">Te damos la bienvenida</h1>
+        <p class="wg-screen__lead">Acá presentás el curso · contexto, objetivos, expectativas. Usá ficha técnica para los metadatos.</p>
+      </header>
+
+      <div class="wg-ficha" data-reveal>
+        <div class="wg-ficha__item">
+          <div class="ico"><iconify-icon icon="mdi:book-open"></iconify-icon></div>
+          <div class="label">Nombre</div>
+          <div class="value">Curso demo</div>
+        </div>
+        <div class="wg-ficha__item">
+          <div class="ico"><iconify-icon icon="mdi:clock-outline"></iconify-icon></div>
+          <div class="label">Duración</div>
+          <div class="value">20–30 min</div>
+        </div>
+        <div class="wg-ficha__item">
+          <div class="ico"><iconify-icon icon="mdi:target"></iconify-icon></div>
+          <div class="label">Objetivo</div>
+          <div class="value">Resultado de aprendizaje principal</div>
+        </div>
+        <div class="wg-ficha__item">
+          <div class="ico"><iconify-icon icon="mdi:account-group"></iconify-icon></div>
+          <div class="label">Audiencia</div>
+          <div class="value">Población objetivo del curso</div>
+        </div>
+      </div>
+
+      <div class="wg-grid-2" style="margin-top:48px;">
+        <div data-reveal>
+          <h3>¿Qué vas a aprender?</h3>
+          <ul style="list-style:none; padding:0; margin:0; display:grid; gap:12px;">
+            <li style="display:flex; gap:12px; align-items:flex-start;">
+              <span style="width:28px; height:28px; background:var(--grad-brand); border-radius:8px; display:grid; place-items:center; color:white; flex-shrink:0; font-size:.85rem;"><iconify-icon icon="mdi:check"></iconify-icon></span>
+              <span>Objetivo de aprendizaje 1.</span>
+            </li>
+            <li style="display:flex; gap:12px; align-items:flex-start;">
+              <span style="width:28px; height:28px; background:var(--grad-brand); border-radius:8px; display:grid; place-items:center; color:white; flex-shrink:0; font-size:.85rem;"><iconify-icon icon="mdi:check"></iconify-icon></span>
+              <span>Objetivo de aprendizaje 2.</span>
+            </li>
+            <li style="display:flex; gap:12px; align-items:flex-start;">
+              <span style="width:28px; height:28px; background:var(--grad-brand); border-radius:8px; display:grid; place-items:center; color:white; flex-shrink:0; font-size:.85rem;"><iconify-icon icon="mdi:check"></iconify-icon></span>
+              <span>Objetivo de aprendizaje 3.</span>
+            </li>
+          </ul>
+        </div>
+        <div data-reveal>
+          <h3>¿Cómo está organizado?</h3>
+          <p>Descripción de la estructura del curso. Editá esto en <code>bienvenida.html</code>.</p>
+          <a href="tema-1.html" class="wg-btn wg-btn--primary">Empezar Tema 1 <iconify-icon icon="mdi:arrow-right" class="arrow"></iconify-icon></a>
+        </div>
+      </div>
+    </article>
+    <nav class="wg-screen-nav" data-wg-screen-nav data-current="bienvenida"></nav>
+  </main>
+</div>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/core.js"></script>
+</body>
+</html>

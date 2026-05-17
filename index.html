@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es" data-version="hibrida">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Portada · Template Waygroup OVA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+<link rel="stylesheet" href="assets/css/presets/theme-waygroup.css" />
+<link rel="stylesheet" href="assets/css/core.css" />
+</head>
+<body class="wg-body">
+
+<button class="wg-burger" data-wg-burger><iconify-icon icon="mdi:menu"></iconify-icon></button>
+
+<div class="wg-app">
+  <aside class="wg-sidebar" data-wg-sidebar data-current="portada"></aside>
+
+  <main class="wg-main">
+    <div class="wg-topbar">
+      <div class="wg-breadcrumb" data-wg-breadcrumb data-current="portada"></div>
+      <div class="wg-topbar__actions">
+        <div class="wg-version-switch" data-wg-version-switch></div>
+        <a href="presets.html" class="wg-iconbtn" title="Cambiar paleta"><iconify-icon icon="mdi:palette"></iconify-icon></a>
+        <a href="workflow.html" class="wg-iconbtn" title="Workflow · cómo crear un curso"><iconify-icon icon="mdi:rocket-launch"></iconify-icon></a>
+        <a href="showcase.html" class="wg-iconbtn wg-iconbtn--accent" title="Catálogo de componentes"><iconify-icon icon="mdi:view-grid"></iconify-icon></a>
+      </div>
+    </div>
+
+    <section class="wg-portada">
+      <div class="wg-portada__grid"></div>
+      <div class="wg-portada__inner" data-reveal>
+        <div class="wg-portada__code">
+          <iconify-icon icon="mdi:certificate-outline"></iconify-icon>
+          TEMPLATE · MARCA BLANCA
+        </div>
+        <h1>
+          <span class="outline">Nombre del</span><br/>
+          curso o programa<br/>
+          <span class="accent">con énfasis aquí.</span>
+        </h1>
+        <p class="wg-portada__sub">
+          Subtítulo descriptivo del curso. Editá este texto y los demás
+          datos del curso en <code>assets/js/course.js</code>.
+        </p>
+
+        <div class="wg-portada__stats">
+          <div class="wg-portada__stat">
+            <div class="value">20–30 <small>min</small></div>
+            <div class="label">Duración</div>
+          </div>
+          <div class="wg-portada__stat-sep"></div>
+          <div class="wg-portada__stat">
+            <div class="value">7 <small>pantallas</small></div>
+            <div class="label">Estructura</div>
+          </div>
+          <div class="wg-portada__stat-sep"></div>
+          <div class="wg-portada__stat">
+            <div class="value">Demo</div>
+            <div class="label">Modo</div>
+          </div>
+          <div class="wg-portada__stat-sep"></div>
+          <div class="wg-portada__stat">
+            <div class="value">General</div>
+            <div class="label">Audiencia</div>
+          </div>
+        </div>
+
+        <div style="display:flex; gap:16px; flex-wrap:wrap; align-items:center;">
+          <a href="bienvenida.html" class="wg-btn wg-btn--primary">Comenzar el curso <iconify-icon icon="mdi:arrow-right" class="arrow"></iconify-icon></a>
+          <a href="presets.html" class="wg-btn wg-btn--ghost"><iconify-icon icon="mdi:palette"></iconify-icon> Ver paletas</a>
+          <a href="showcase.html" class="wg-btn wg-btn--ghost"><iconify-icon icon="mdi:view-grid"></iconify-icon> Componentes</a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="wg-screen-nav" data-wg-screen-nav data-current="portada"></nav>
+  </main>
+</div>
+
+<script src="assets/js/course.js"></script>
+<script src="assets/js/core.js"></script>
+</body>
+</html>
